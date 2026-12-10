@@ -26,7 +26,7 @@ Every tool has a title and is marked read-only or as one that makes changes, so 
 
 ## Set up
 
-You need an IssueFlow account. [Sign up at issueflow.cloud](https://www.issueflow.cloud). Without one, the server still answers questions from the documentation.
+You need an IssueFlow account: see [issueflow.cloud](https://www.issueflow.cloud) to get started. Without one, the server still answers questions from the documentation.
 
 ### VS Code and GitHub Copilot
 
