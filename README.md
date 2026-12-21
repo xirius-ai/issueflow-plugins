@@ -20,13 +20,13 @@ It is a hosted remote server, using streamable HTTP and OAuth 2.1 sign-in with G
 | **Configuration** | Read and validate a solution's workflow configuration, look up config keys, start from templates |
 | **Learning and optimization** | Review the lessons agents learned, and approve or reject workflow improvement proposals |
 | **Workers and scheduled agents** | See worker health, drain a worker, run a scheduled agent now |
-| **Documentation** | Read IssueFlow's guides and docs, also before you sign in |
+| **Documentation** | Read IssueFlow's guides and docs |
 
 Every tool has a title and is marked read-only or as one that makes changes, so your client can ask you before acting. What you can see and change follows your IssueFlow account and role.
 
 ## Set up
 
-You need an IssueFlow account: see [issueflow.cloud](https://www.issueflow.cloud) to get started. Without one, the server still answers questions from the documentation.
+You need an IssueFlow account: see [issueflow.cloud](https://www.issueflow.cloud) to get started. The server needs you to sign in. The [documentation](https://portal.issueflow.cloud/docs) is public, so you can read it without an account.
 
 ### VS Code and GitHub Copilot
 
@@ -45,7 +45,7 @@ Or add it by hand to `.vscode/mcp.json` in your workspace, or to your user MCP c
 }
 ```
 
-Start the server, open Copilot Chat in **Agent** mode, and pick the IssueFlow tools. The first time a tool needs your account, VS Code opens a browser window. Sign in with GitHub and select **Allow**.
+Start the server, open Copilot Chat in **Agent** mode, and pick the IssueFlow tools. The first time the server starts, VS Code opens a browser window. Sign in with GitHub and select **Allow**.
 
 ### Claude Code
 
@@ -61,7 +61,7 @@ The `issueflow` plugin connects Claude Code to IssueFlow and adds three skills:
 
 ### Claude, ChatGPT, Cursor and other MCP clients
 
-Add `https://api.issueflow.cloud/mcp` as a remote MCP server or custom connector. Your client opens the GitHub sign-in the first time it's needed.
+Add `https://api.issueflow.cloud/mcp` as a remote MCP server or custom connector. Your client opens the GitHub sign-in when it first connects.
 
 ## Use it
 
