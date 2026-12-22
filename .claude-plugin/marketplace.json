@@ -9,7 +9,7 @@
     {
       "name": "issueflow",
       "source": "./plugins/issueflow",
-      "description": "Run your IssueFlow agent workflows from Claude: see your board, what's waiting on you, and answer holds."
+      "description": "IssueFlow supervises your AI coding agents from GitHub issue to merged pull request, so you're involved only when it matters. Works with the agents and tools you already use."
     }
   ]
 }
