@@ -5,7 +5,7 @@
     "email": "info@xirius.com"
   },
   "metadata": {
-    "description": "IssueFlow for Cursor"
+    "description": "IssueFlow for Grok Build (formerly Cursor)"
   },
   "plugins": [
     {

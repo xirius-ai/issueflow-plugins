@@ -59,7 +59,7 @@ The `issueflow` plugin connects Claude Code to IssueFlow and adds three skills:
 /plugin install issueflow --marketplace xirius-ai/issueflow-plugins
 ```
 
-### Claude, ChatGPT, Cursor and other MCP clients
+### Claude, ChatGPT, Grok Build (formerly Cursor) and other MCP clients
 
 Add `https://api.issueflow.cloud/mcp` as a remote MCP server or custom connector. Your client opens the GitHub sign-in when it first connects.
 
