@@ -1,0 +1,17 @@
+{
+  "name": "issueflow",
+  "owner": {
+    "name": "XiriuS",
+    "email": "info@xirius.com"
+  },
+  "metadata": {
+    "description": "IssueFlow for Grok Build (formerly Cursor)"
+  },
+  "plugins": [
+    {
+      "name": "issueflow",
+      "source": "./plugins/issueflow-editors",
+      "description": "IssueFlow supervises your AI coding agents from GitHub issue to merged pull request, so you're involved only when it matters."
+    }
+  ]
+}

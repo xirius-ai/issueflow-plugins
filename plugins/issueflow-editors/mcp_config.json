@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "issueflow": {
+      "url": "https://api.issueflow.cloud/mcp"
+    }
+  }
+}

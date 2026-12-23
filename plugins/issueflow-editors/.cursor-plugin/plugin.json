@@ -1,0 +1,28 @@
+{
+  "name": "issueflow",
+  "version": "0.1.0",
+  "description": "IssueFlow supervises your AI coding agents from GitHub issue to merged pull request, so you're involved only when it matters.",
+  "author": {
+    "name": "XiriuS",
+    "email": "info@xirius.com"
+  },
+  "homepage": "https://www.issueflow.cloud",
+  "repository": "https://github.com/xirius-ai/issueflow-plugins",
+  "license": "MIT",
+  "keywords": [
+    "issueflow",
+    "ai-agents",
+    "coding-agents",
+    "agent-orchestration",
+    "workflow",
+    "workflow-automation",
+    "github",
+    "github-issues",
+    "pull-requests",
+    "code-review",
+    "human-in-the-loop",
+    "software-development",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
